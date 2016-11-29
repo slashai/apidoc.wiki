@@ -1,0 +1,1 @@
+(c) 2015-2016 slash.ai a product of Team Hellfall UG(haftungsbeschränkt)
